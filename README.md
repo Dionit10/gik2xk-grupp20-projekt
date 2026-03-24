@@ -51,7 +51,7 @@ Vid första uppstart skapas exempeldata automatiskt (seed):
 
 ---
 
-## Funktionskrav (minimum) – Uppfyllda
+## Funktionskrav
 
 ### Som kund:
 - ✅ Se en vy av flera produkter (startsidan `/`)
@@ -66,7 +66,7 @@ Vid första uppstart skapas exempeldata automatiskt (seed):
 
 ---
 
-## Tekniska krav – Uppfyllda
+## Tekniska krav
 
 - ✅ **SQL-databas:** SQLite
 - ✅ **Backend:** Node.js + Express
@@ -77,7 +77,7 @@ Vid första uppstart skapas exempeldata automatiskt (seed):
 
 ---
 
-## Utökad funktionalitet (ej krav)
+## Utökad funktionalitet
 
 - ✅ **Inloggning + React Context** – bcrypt-hashade lösenord, JWT-tokens, AuthContext
 - ✅ **CRUD för användare i frontend** – Admin-sida under `/admin/users`
